@@ -160,3 +160,9 @@ CACHES = {
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
 TELEGRAM_BOT_USERNAME = os.getenv("TELEGRAM_BOT_USERNAME")
 
+
+VOICE_CLONE_API_URL = "https://api.kiritts.com/v1/audio/speech"
+
+VOICE_CLONE_API_KEY = os.getenv("KIRI_API_KEY")
+
+KIRI_DEFAULT_VOICE = "Maly"
